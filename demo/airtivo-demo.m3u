@@ -1,0 +1,173 @@
+#EXTM3U x-tvg-url="https://aozturk57.github.io/airtivo-data/demo/epg.xml.gz"
+#EXTINF:-1 tvg-id="lumen1.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumen1.svg" group-title="TR | ULUSAL",Lumen 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="lumen2.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumen2.svg" group-title="TR | ULUSAL",Lumen 2
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="ufuk.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/ufuk.svg" group-title="TR | ULUSAL",Kanal Ufuk
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="meridyen.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/meridyen.svg" group-title="TR | ULUSAL",Meridyen TV
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="pusula.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/pusula.svg" group-title="TR | HABER",Pusula Haber
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="eksen.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/eksen.svg" group-title="TR | HABER",Eksen 24
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="vizor1.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor1.svg" group-title="TR | SPOR",Vizör Spor 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="vizor2.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor2.svg" group-title="TR | SPOR",Vizör Spor 2
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="vizor3.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor3.svg" group-title="TR | SPOR",Vizör Spor 3
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="kort.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/kort.svg" group-title="TR | SPOR",Kort TV
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="pist.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/pist.svg" group-title="TR | SPOR",Pist Motor
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="sahnefilm.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/sahnefilm.svg" group-title="TR | SİNEMA",Sahne Film
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="sahnedizi.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/sahnedizi.svg" group-title="TR | SİNEMA",Sahne Dizi
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="perde.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/perde.svg" group-title="TR | SİNEMA",Perde Klasik
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="yaban.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/yaban.svg" group-title="TR | BELGESEL",Yaban Belgesel
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="derinmavi.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/derinmavi.svg" group-title="TR | BELGESEL",Derin Mavi Belgesel
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="zipzip.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/zipzip.svg" group-title="TR | ÇOCUK",Zıpzıp Çocuk
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="minikbulut.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/minikbulut.svg" group-title="TR | ÇOCUK",Minik Bulut Çocuk
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="ritim.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/ritim.svg" group-title="TR | MÜZİK",Ritim Müzik
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="akustik.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/akustik.svg" group-title="TR | MÜZİK",Akustik Müzik
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="lumen3.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumen3.svg" group-title="TR | ULUSAL",Lumen 3
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="defne.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/defne.svg" group-title="TR | ULUSAL",Kanal Defne
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="goktasi.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/goktasi.svg" group-title="TR | ULUSAL",Göktaşı TV
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="yelken.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/yelken.svg" group-title="TR | ULUSAL",Yelken TV
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="pusulaeko.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/pusulaeko.svg" group-title="TR | HABER",Pusula Ekonomi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="eksendunya.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/eksendunya.svg" group-title="TR | HABER",Eksen Dünya
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="manset.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/manset.svg" group-title="TR | HABER",Manşet 7/24
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="vizor4.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor4.svg" group-title="TR | SPOR",Vizör Spor 4
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="raket.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/raket.svg" group-title="TR | SPOR",Raket TV
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="kulvar.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/kulvar.svg" group-title="TR | SPOR",Kulvar Spor
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="sahneaksiyon.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/sahneaksiyon.svg" group-title="TR | SİNEMA",Sahne Aksiyon
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="perdekomedi.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/perdekomedi.svg" group-title="TR | SİNEMA",Perde Komedi
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="sahneaile.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/sahneaile.svg" group-title="TR | SİNEMA",Sahne Aile
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="yabanvahsi.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/yabanvahsi.svg" group-title="TR | BELGESEL",Yaban Vahşi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="rota.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/rota.svg" group-title="TR | BELGESEL",Keşif Rotası
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="zipzipjr.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/zipzipjr.svg" group-title="TR | ÇOCUK",Zıpzıp Junior
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="masal.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/masal.svg" group-title="TR | ÇOCUK",Masal Kutusu
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="ritimpop.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/ritimpop.svg" group-title="TR | MÜZİK",Ritim Pop
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="nagme.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/nagme.svg" group-title="TR | MÜZİK",Nağme Türkü
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="lumenone.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumenone.svg" group-title="UK | ENTERTAINMENT",Lumen One
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="lumentwo.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumentwo.svg" group-title="UK | ENTERTAINMENT",Lumen Two
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="lumenthree.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumenthree.svg" group-title="UK | ENTERTAINMENT",Lumen Three
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="compass.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/compass.svg" group-title="UK | NEWS",Compass News
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="axis.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/axis.svg" group-title="UK | NEWS",Axis 24 News
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="vizorsports1.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports1.svg" group-title="UK | SPORTS",Vizor Sports 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="vizorsports2.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports2.svg" group-title="UK | SPORTS",Vizor Sports 2
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="vizorsports3.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports3.svg" group-title="UK | SPORTS",Vizor Sports 3
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="courtside.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/courtside.svg" group-title="UK | SPORTS",Courtside
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="pitlane.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/pitlane.svg" group-title="UK | SPORTS",Pitlane
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="stagemovies.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/stagemovies.svg" group-title="UK | MOVIES",Stage Movies
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="stagedrama.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/stagedrama.svg" group-title="UK | MOVIES",Stage Drama
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="curtain.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/curtain.svg" group-title="UK | MOVIES",Curtain Classics
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="wildscape.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/wildscape.svg" group-title="UK | DOCUMENTARY",Wildscape
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="deepblue.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/deepblue.svg" group-title="UK | DOCUMENTARY",Deep Blue Documentary
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="bounce.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/bounce.svg" group-title="UK | KIDS",Bounce Kids
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="littlecloud.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/littlecloud.svg" group-title="UK | KIDS",Little Cloud Kids
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="rhythm.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/rhythm.svg" group-title="UK | MUSIC",Rhythm Music
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="acoustic.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/acoustic.svg" group-title="UK | MUSIC",Acoustic Music
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="lumenfour.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumenfour.svg" group-title="UK | ENTERTAINMENT",Lumen Four
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="harbour.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/harbour.svg" group-title="UK | ENTERTAINMENT",Harbour TV
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="meteor.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/meteor.svg" group-title="UK | ENTERTAINMENT",Meteor One
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="compassbiz.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/compassbiz.svg" group-title="UK | NEWS",Compass Business
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="axisworld.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/axisworld.svg" group-title="UK | NEWS",Axis World
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="headline.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/headline.svg" group-title="UK | NEWS",Headline News
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="vizorsports4.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports4.svg" group-title="UK | SPORTS",Vizor Sports 4
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="racquet.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/racquet.svg" group-title="UK | SPORTS",Racquet TV
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="lanesports.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lanesports.svg" group-title="UK | SPORTS",Lane Sports
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="stageaction.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/stageaction.svg" group-title="UK | MOVIES",Stage Action
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="curtaincomedy.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/curtaincomedy.svg" group-title="UK | MOVIES",Curtain Comedy
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="stagefamily.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/stagefamily.svg" group-title="UK | MOVIES",Stage Family
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="safari.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/safari.svg" group-title="UK | DOCUMENTARY",Wildscape Safari
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="waypoint.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/waypoint.svg" group-title="UK | DOCUMENTARY",Waypoint Docs
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="bouncejr.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/bouncejr.svg" group-title="UK | KIDS",Bounce Junior
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="storybox.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/storybox.svg" group-title="UK | KIDS",Story Box
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="rhythmpop.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/rhythmpop.svg" group-title="UK | MUSIC",Rhythm Pop
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="folknotes.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/folknotes.svg" group-title="UK | MUSIC",Folk Notes
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="vizor1.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor1.svg" group-title="TR | SPOR",TR: VİZÖR SPOR 1 FHD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="vizor1.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor1.svg" group-title="TR | SPOR",TR: VİZÖR SPOR 1 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="vizor2.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizor2.svg" group-title="TR | SPOR",TR: VİZÖR SPOR 2 FHD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="lumen1.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumen1.svg" group-title="TR | ULUSAL",TR: LUMEN 1 4K
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="ufuk.tr" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/ufuk.svg" group-title="TR | ULUSAL",TR: KANAL UFUK HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="vizorsports1.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports1.svg" group-title="UK | SPORTS",UK| VIZOR SPORTS 1 FHD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="vizorsports1.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports1.svg" group-title="UK | SPORTS",UK| VIZOR SPORTS 1 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="vizorsports2.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/vizorsports2.svg" group-title="UK | SPORTS",UK| VIZOR SPORTS 2 FHD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="lumenone.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumenone.svg" group-title="UK | ENTERTAINMENT",UK| LUMEN ONE 4K
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="lumenthree.uk" tvg-logo="https://aozturk57.github.io/airtivo-data/demo/logos/lumenthree.svg" group-title="UK | ENTERTAINMENT",UK| LUMEN THREE HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8

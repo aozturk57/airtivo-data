@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 40 478 176" width="478" height="176">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#65a30d"/></linearGradient></defs>
+<g transform="translate(6 0) scale(0.86) translate(10 20)"><path d="M70 186 Q60 80 190 66 Q196 190 70 186 Z" fill="url(#g)"/><path d="M80 176 L160 96" stroke="#0b1020" stroke-width="8"/></g>
+<text x="232" y="132" font-family="sans-serif" font-weight="800" font-size="60" fill="#ffffff" letter-spacing="-1">Yaban</text>
+<text x="234" y="184" font-family="sans-serif" font-weight="600" font-size="34" fill="#16a34a" letter-spacing="1">BELGESEL</text>
+</svg>
