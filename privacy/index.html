@@ -25,7 +25,7 @@
 <p class="muted">Yürürlük: 15 Aralık 2026 · Uygulama: Airtivo (Android TV / Google TV, <code>app.airtivo.tv</code>)</p>
 
 <h2>Kısaca</h2>
-<p>Airtivo hesap açtırmaz, reklam göstermez, kullanım takibi yapmaz. Eklediğin listeler ve hesap bilgilerin yalnızca cihazında saklanır; bize gönderilmez. Bize yalnızca senin gönderdiğin geri bildirim ve izin verdiğin çökme kayıtları gelir (aşağıda).</p>
+<p>Airtivo hesap açtırmaz, reklam göstermez, kullanım takibi yapmaz. Eklediğin listeler ve hesap bilgilerin yalnızca cihazında saklanır; bize gönderilmez. Bize yalnızca senin gönderdiğin geri bildirim ve izin verdiğin çökme kayıtları gelir; eşitlemeyi açarsan bir de bizim okuyamadığımız şifreli bir paket saklanır (aşağıda).</p>
 
 <h2>Cihazında kalanlar</h2>
 <ul>
@@ -47,6 +47,9 @@
 <h2>Geri bildirim ve çökme kayıtları</h2>
 <p>Ayarlar › Geri bildirim gönder ile yazdığın kayıt Airtivo sunucusuna gider: seçtiğin konu, yazdığın metin ve (seçili bırakırsan) teşhis bilgisi: uygulama sürümü, cihaz modeli, Android sürümü, dil, liste sayısı ve uygulamanın son hata satırları. Airtivo beklenmedik şekilde kapanırsa çökme kaydı önce yalnızca cihazına yazılır; bir sonraki açılışta sorulur ve yalnızca izin verirsen gönderilir (Ayarlar › Çökme raporları: Sor / Her zaman gönder / Gönderme).</p>
 <p>Gönderilmeden önce kayıttan liste adresleri (yalnızca sunucunun alan adı kalır), Xtream kullanıcı adı ve şifren ve e-posta adresleri silinir. Hesap, ad ya da reklam kimliği gönderilmez; IP adresin saklanmaz. Kayıtlar yalnızca sorunları düzeltmek için kullanılır, kimseyle paylaşılmaz ve 180 gün sonra silinir. Bir kaydının silinmesini istersen ekranda gösterilen kayıt numarasıyla bize yaz.</p>
+
+<h2>Evdeki cihazlarla eşitleme</h2>
+<p>Ayarlar › Evdeki cihazlarla eşitle kapalı başlar. Açarsan favorilerin, favori listelerin, takip ettiğin takımlar, hatırlatmaların, İzleme listen ve filmlerde kaldığın yer evdeki diğer Airtivo'larınla aynı tutulur. Bunun için bu bilgiler cihazında, yalnızca senin cihazlarında bulunan bir anahtarla şifrelenir (AES-256) ve Airtivo sunucusunda saklanır. Anahtarı biz bilmeyiz; sunucu içeriği okuyamaz, yalnızca rastgele bir grup numarası, paketin boyutu ve son değişme zamanı görünür. Liste adreslerin, Xtream bilgilerin, PIN'in ve kayıtların pakete girmez. Bir cihazı gruptan çıkardığında o cihaz artık eşitlemez; 180 gün hiçbir cihazın güncellemediği paketler silinir.</p>
 
 <h2>Telefondan kurulum</h2>
 <p>Telefondan kurulumu seçersen Airtivo ev ağında geçici bir sayfa açar. Telefonunda yazdığın bilgi doğrudan televizyonuna gider; internete çıkmaz. Telefonun güvenli bağlantı kurabilsin diye televizyon, ev ağındaki adresini (ör. 192.168.1.20) adlara çeviren herkese açık bir DNS servisinden (local-ip.sh) sertifika indirir; bu servise yalnızca bu yerel adres gider, liste ya da hesap bilgisi gitmez. Sayfa kurulum bitince kapanır.</p>
@@ -71,7 +74,7 @@
 <p class="muted">Effective: 15 December 2026 · App: Airtivo (Android TV / Google TV, <code>app.airtivo.tv</code>)</p>
 
 <h2>In short</h2>
-<p>Airtivo needs no account, shows no ads and does no usage tracking. The lists you add and your account details are stored only on your device and are never sent to us. We only receive feedback you send and crash reports you allow (see below).</p>
+<p>Airtivo needs no account, shows no ads and does no usage tracking. The lists you add and your account details are stored only on your device and are never sent to us. We only receive feedback you send and crash reports you allow; if you turn on sync, we also store an encrypted package that we cannot read (see below).</p>
 
 <h2>What stays on your device</h2>
 <ul>
@@ -93,6 +96,9 @@
 <h2>Feedback and crash reports</h2>
 <p>What you send from Settings › Send feedback goes to the Airtivo server: the topic you pick, the text you write and (if you leave it on) diagnostic info: app version, device model, Android version, language, number of lists and the app's recent error lines. If Airtivo closes unexpectedly, a crash report is first written only to your device; you are asked the next time you open the app and it is sent only if you allow it (Settings › Crash reports: Ask / Always send / Don't send).</p>
 <p>Before sending, list addresses (only the server's domain remains), your Xtream user name and password, and email addresses are removed. No account, name or advertising ID is sent; your IP address is not stored. Reports are used only to fix problems, are not shared with anyone and are deleted after 180 days. To have a report deleted, contact us with the reference number shown on screen.</p>
+
+<h2>Sync with devices at home</h2>
+<p>Settings › Sync with devices at home starts off. If you turn it on, your favourites, favourite lists, followed teams, reminders, My list and where you left off in movies are kept the same on your other Airtivo devices at home. To do this, the data is encrypted on your device (AES-256) with a key that exists only on your devices, and is stored on the Airtivo server. We do not know the key; the server cannot read the content and only sees a random group number, the package size and when it last changed. Your list addresses, Xtream details, PIN and recordings are never included. When you remove a device from the group it stops syncing; packages no device has updated for 180 days are deleted.</p>
 
 <h2>Setup from your phone</h2>
 <p>If you choose phone setup, Airtivo opens a temporary page on your home network. What you type on your phone goes straight to your TV and never leaves your network. So your phone can open a secure connection, the TV downloads a certificate from a public DNS service (local-ip.sh) that maps home-network addresses (e.g. 192.168.1.20) to names; only that local address reaches the service, never your list or account details. The page closes when setup is done.</p>
